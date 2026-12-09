@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>أساسيات منصات التجارة الإلكترونية</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>أساسيات منصات التجارة الإلكترونية</h1>
+<p>المكونات الرئيسية للمتجر الإلكتروني</p>
+<button id="welcomeBtn">اضغط هنا للترحيب 👋</button>
+<p id="welcomeMsg"></p>
+<button id="colorBtn">تغيير لون الخلفية 🎨</button>
+</header>
+<main>
+<section class="card">
+<h2>ما هي التجارة الإلكترونية؟</h2>
+<p>التجارة الإلكترونية هي بيع وشراء المنتجات والخدمات عبر الإنترنت، وتتم من خلال منصات ومتاجر إلكترونية تتيح للعميل تصفح المنتجات وطلبها والدفع بسهولة من أي مكان.</p>
+</section>
+<section class="card">
+<h2>المكونات الرئيسية للمتجر الإلكتروني</h2>
+<table>
+<tr><th>المكون</th><th>وظيفته</th></tr>
+<tr><td>واجهة المتجر</td><td>عرض المنتجات والصور والأسعار</td></tr>
+<tr><td>سلة التسوق</td><td>تجميع المنتجات قبل الشراء</td></tr>
+<tr><td>بوابة الدفع</td><td>دفع آمن بالفيزا أو المحفظة</td></tr>
+<tr><td>إدارة الطلبات</td><td>متابعة الطلب والشحن والتوصيل</td></tr>
+<tr><td>خدمة العملاء</td><td>الرد على استفسارات وشكاوى العملاء</td></tr>
+</table>
+</section>
+<section class="card">
+<h2>أشهر منصات التجارة الإلكترونية</h2>
+<ul>
+<li><b>Shopify:</b> سهلة وسريعة للمبتدئين</li>
+<li><b>WooCommerce:</b> تعمل مع ووردبريس</li>
+<li><b>Magento:</b> للمتاجر الكبيرة والاحترافية</li>
+<li><b>Salla و زد:</b> مشهورة في الوطن العربي</li>
+</ul>
+</section>
+<button id="toggleBtn">إظهار / إخفاء الخلاصة 👇</button>
+<section class="card" id="summary">
+<h2>الخلاصة</h2>
+<p>نجاح أي متجر إلكتروني يعتمد على تصميم سهل، ودفع آمن، وشحن سريع، وخدمة عملاء ممتازة، وثقة العميل في المتجر.</p>
+</section>
+</main>
+<footer>
+<p>إعداد: تسنيم ثروت | مشروع Final Task</p>
+</footer>
+<script>
+document.getElementById("welcomeBtn").onclick = function(){
+document.getElementById("welcomeMsg").textContent = "أهلاً بيك في موقعي! نورت صفحة التجارة الإلكترونية ❤️";
+alert("أهلاً بيك في موقعي! نورتنا ❤️");
+};
+document.getElementById("colorBtn").onclick = function(){
+document.body.classList.toggle("dark");
+};
+document.getElementById("toggleBtn").onclick = function(){
+var s = document.getElementById("summary");
+if(s.style.display === "none"){ s.style.display = "block"; }
+else { s.style.display = "none"; }
+};
+</script>
+</body>
+  </html>
